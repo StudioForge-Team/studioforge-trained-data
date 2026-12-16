@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.22.2",
-  "publishedAt": "2026-11-22T17:00:36.156Z",
+  "version": "2026.12.16.1",
+  "publishedAt": "2026-12-16T01:47:55.865Z",
   "files": [
     {
       "name": "own-model.json",
-      "sha256": "ab628955ecae57f42c8633abc0d33b673a2b822e40437ecdd93e4ff3337ef4ff",
-      "size": 4697380
+      "sha256": "dd348735eb1dc3bafa010997cc213e343a84e1fad93ea8086473e906098e932d",
+      "size": 6514903
     },
     {
       "name": "text-model.json",
